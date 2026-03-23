@@ -1,4 +1,4 @@
-This is the Official repository of **100 Days of Java Backend Development From Beginner/Newbie to deploying Microservices** on YouTube
+This is the Official repository of **100 Days of Spring Boot & Java Backend Development From Beginner/Newbie to deploying Microservices** on YouTube
 
 ## Take Your Learning Further
 
